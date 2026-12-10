@@ -131,8 +131,17 @@ OUTPUT_DIR/
 
 
 
-## Contact
+## Cite
+```
+@InProceedings{Xie_2026_CVPR,
+    author    = {Xie, Yudi and Zhou, Zhongao and Yang, Bin and Chen, Zhenghan and Ye, Mang},
+    title     = {Towards Cross-Modal Preservation, Consistency and Alignment for Privacy-Preserving Visible-Infrared Person Re-Identification},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+    month     = {June},
+    year      = {2026},
+    pages     = {11273-11282}
+}
+```
 
-x2471722964@outlook.com
 
 
